@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "br.com.pixagent/pixagent",
+  "title": "PixAgent",
+  "description": "Buy from real sellers and pay with Pix: scoped mandate, human approval, and a verifiable receipt.",
+  "version": "1.0.0",
+  "websiteUrl": "https://pixagent.com.br",
+  "repository": {
+    "url": "https://github.com/rodrigofuzaro/pixagent",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://pixagent.com.br/api/mcp"
+    }
+  ]
+}
